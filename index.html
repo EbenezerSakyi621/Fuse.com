@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ODK Photo Rating Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+/* Full screen animated gradient background */
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(270deg, green, white, yellow, white);
+  background-size: 800% 800%;
+  animation: gradientAnimation 20s ease infinite;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: 000;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Animate the background gradient */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+</style>
+</head>
+<body>
+  <header>
+    <h1>📷 ODK Photo Rating Gallery</h1><br>
+<a href="admin.html" class="admin-button">🔧 Admin Panel</a>
+
+
+    <h5>Upload your photo, give your thoughts, and rate others!</h5>
+<h6>This week Otumfuo Osei Tutu II College is having a drip competion between <b>Travis Tymer </b>and <b>Yung Boi Karvis</b><br>Upload any photo of these two that you have and start rating and commenting</h6>
+  </header>
+<div id="loadingOverlay" class="loading-overlay" style="display:none;">
+  <div class="spinner"></div>
+  <p>ODK is validating your photo..</p>
+</div>
+
+  <section class="upload-section">
+    <label class="upload-label">
+      <input type="file" id="photoUpload" accept="image/*" />
+      <span>➕ Upload Image</span>
+    </label>
+  </section>
+
+  <main id="gallery" class="gallery"></main>
+<!--
+<button id="clearAllBtn" class="clear-btn">🗑️ Clear All</button>
+
+-->
+
+
+  <footer>
+    <p>Made with ❤️ by ODK</p><br><p>Every comment given an this website should not be abusive else, it will be delated
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

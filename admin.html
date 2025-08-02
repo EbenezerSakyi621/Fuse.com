@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <div id="authOverlay">
+    <div id="authBox">
+      <h2>Admin Login</h2>
+      <input type="password" id="adminPassword" placeholder="Enter admin password" />
+      <button id="loginBtn">Login</button>
+      <p id="authError"></p>
+    </div>
+  </div>
+
+  <main style="display: none;">
+    <h1>Admin: Manage Uploaded Photos</h1>
+    <div id="adminGallery"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
